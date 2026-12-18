@@ -16,6 +16,7 @@ jobs:
             
           # Options
           user: ilanRosenbaum
+          commits_authoring: ${{ secrets.METRICS_WORK_AUTHOR && format('ilanRosenbaum, {0}', secrets.METRICS_WORK_AUTHOR) || 'ilanRosenbaum' }}
           template: classic
           base: activity, community, repositories, metadata
           config_padding: 10%
